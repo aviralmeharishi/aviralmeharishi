@@ -56,6 +56,8 @@ Time series forecasting on Delhi air quality, with two Diwalis in the data, and 
 
 ## Get in touch
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aviralmeharishi)
-[![Resume](https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1FtDDixcriYjhBAfrsF_CjidAteWHd06-/view?usp=drive_link)
-[![Email](https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aviralmeharishi@gmail.com)
+Questions about a project, or want to talk data and ML? LinkedIn is the quickest way to reach me.
+
+<a href="https://www.linkedin.com/in/aviralmeharishi"><img src="assets/contact-linkedin.svg" width="190" alt="LinkedIn"></a>&nbsp;
+<a href="https://drive.google.com/file/d/1FtDDixcriYjhBAfrsF_CjidAteWHd06-/view?usp=drive_link"><img src="assets/contact-resume.svg" width="190" alt="Resume"></a>&nbsp;
+<a href="mailto:aviralmeharishi@gmail.com"><img src="assets/contact-email.svg" width="190" alt="Email"></a>
