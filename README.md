@@ -31,6 +31,13 @@ Most of my projects have a live app, and every README says plainly what the mode
 
 <sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
 
+## Practice
+
+- [**Machine Learning**](https://github.com/aviralmeharishi/machine-learning): 13 end-to-end projects in classification, regression and clustering.
+- [**Data Explorations**](https://github.com/aviralmeharishi/Data-Explorations): 15 real datasets taken from clean-up to findings, including Lok Sabha 2024 seat maps.
+- [**SQL Case Studies**](https://github.com/aviralmeharishi/sql): four MySQL business case studies, up to window functions and CTEs.
+- [**ETL**](https://github.com/aviralmeharishi/etl-extract_transform_load), [**Excel**](https://github.com/aviralmeharishi/projects-on-excel) and [**Dashboarding**](https://github.com/aviralmeharishi/dashboarding) (Power BI).
+
 ## Skills
 
 <img src="assets/skills.svg" alt="Python, pandas, SQL, scikit-learn, XGBoost, LightGBM, Gemini API, RAG, NLP, Streamlit, Power BI, Excel" width="100%">
