@@ -15,4 +15,8 @@ Most of my projects have a live app, and every README says plainly what the mode
 <a href="https://job-genie.streamlit.app/"><img src="assets/card-job-genie.svg" width="49%" alt="Job Genie"></a>
 </p>
 
-<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie)</sub>
+<p align="center">
+<a href="https://documind-aviral.streamlit.app/"><img src="assets/card-documind.svg" width="49%" alt="DocuMind"></a>
+</p>
+
+<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff)</sub>
