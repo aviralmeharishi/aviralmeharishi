@@ -2,6 +2,8 @@
 
 <img src="assets/hero.svg" alt="Aviral Meharishi, AI engineer" width="100%">
 
+<p><b><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#a-closer-look">A closer look</a> &nbsp;·&nbsp; <a href="#practice">Practice</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#get-in-touch">Contact</a></b></p>
+
 <img src="assets/stats.svg" alt="6 live apps, 13 ML projects, 15 datasets explored, 4 SQL case studies" width="100%">
 
 </div>
