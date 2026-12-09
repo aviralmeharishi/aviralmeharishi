@@ -31,6 +31,12 @@ Most of my projects have a live app, and every README says plainly what the mode
 
 <sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
 
+## A closer look
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor/main/assets/blood_group_trap_dark.png"><img src="https://raw.githubusercontent.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor/main/assets/blood_group_trap.png" width="55%" alt="Heart disease rate by blood group: blood group O has zero cases"></picture></p>
+
+While building Cardiolens I found that blood group O had **zero** heart-disease cases in 124,025 people. A model that used it looked much better (AUC 0.84 to 0.93) and was wrong. I removed it and rebuilt the model. Checking the data before trusting it is the habit I care about most.
+
 ## Practice
 
 - [**Machine Learning**](https://github.com/aviralmeharishi/machine-learning): 13 end-to-end projects in classification, regression and clustering.
