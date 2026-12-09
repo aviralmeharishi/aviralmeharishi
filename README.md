@@ -23,7 +23,7 @@ Most of my projects have a live app, and every README says plainly what the mode
 </p>
 
 <p align="center">
-<a href="https://gij9bnhtqtz6kmfsyp7pyd.streamlit.app/"><img src="assets/card-inn-hotel.svg" width="49%" alt="INN Hotel"></a>
+<a href="https://hotelroomcancellationprediction.streamlit.app/"><img src="assets/card-inn-hotel.svg" width="49%" alt="INN Hotel"></a>
 <a href="https://mindcheck-whxhq4grx9xlzqpgfze8ku.streamlit.app/"><img src="assets/card-mindcheck.svg" width="49%" alt="MindCheck"></a>
 </p>
 
