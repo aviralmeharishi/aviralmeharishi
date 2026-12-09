@@ -4,7 +4,7 @@
 
 <p><b><a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#a-closer-look">A closer look</a> &nbsp;·&nbsp; <a href="#practice">Practice</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#get-in-touch">Contact</a></b></p>
 
-<img src="assets/stats.svg" alt="6 live apps, 13 ML projects, 15 datasets explored, 4 SQL case studies" width="100%">
+<img src="assets/stats.svg" alt="7 live apps, 13 ML projects, 15 datasets explored, 4 SQL case studies" width="100%">
 
 </div>
 
@@ -28,10 +28,11 @@ Most of my projects have a live app, and every README says plainly what the mode
 </p>
 
 <p align="center">
+<a href="https://ngo-country-status-by-aviral.streamlit.app/"><img src="assets/card-help-ngo.svg" width="49%" alt="HELP-NGO"></a>
 <a href="https://github.com/aviralmeharishi/sentiment-analysis"><img src="assets/card-union-budget.svg" width="49%" alt="Union Budget"></a>
 </p>
 
-<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
+<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-) · [HELP-NGO](https://github.com/aviralmeharishi/help-ngo) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
 
 ## A closer look
 
