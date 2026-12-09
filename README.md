@@ -30,3 +30,7 @@ Most of my projects have a live app, and every README says plainly what the mode
 </p>
 
 <sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
+
+## Skills
+
+<img src="assets/skills.svg" alt="Python, pandas, SQL, scikit-learn, XGBoost, LightGBM, Gemini API, RAG, NLP, Streamlit, Power BI, Excel" width="100%">

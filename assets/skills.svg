@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><title>Skills</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1b1240"/></linearGradient></defs>
+<rect width="1280" height="240" rx="24" fill="url(#bg)"/><rect x="0.5" y="0.5" width="1279" height="239" rx="23.5" fill="none" stroke="#ffffff22"/>
+<text x="40" y="48" font-size="14" font-weight="700" fill="#ff7ac2">Data</text>
+<rect x="220" y="30" width="67" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="254" y="47" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Python</text>
+<rect x="297.04" y="30" width="67" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="331" y="47" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">pandas</text>
+<rect x="374.08000000000004" y="30" width="59" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="404" y="47" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">NumPy</text>
+<rect x="443.28000000000003" y="30" width="44" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="465" y="47" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">SQL</text>
+<rect x="496.8" y="30" width="59" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="526" y="47" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">MySQL</text>
+<text x="40" y="98" font-size="14" font-weight="700" fill="#ff7ac2">ML</text>
+<rect x="220" y="80" width="114" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="277" y="97" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">scikit-learn</text>
+<rect x="344.08000000000004" y="80" width="75" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="382" y="97" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">XGBoost</text>
+<rect x="428.96000000000004" y="80" width="83" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="470" y="97" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">LightGBM</text>
+<rect x="521.6800000000001" y="80" width="106" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="575" y="97" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Time series</text>
+<text x="40" y="148" font-size="14" font-weight="700" fill="#ff7ac2">AI</text>
+<rect x="220" y="130" width="98" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="269" y="147" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Gemini API</text>
+<rect x="328.4" y="130" width="44" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="350" y="147" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">RAG</text>
+<rect x="381.91999999999996" y="130" width="44" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="404" y="147" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">NLP</text>
+<rect x="435.43999999999994" y="130" width="67" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="469" y="147" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Ollama</text>
+<text x="40" y="198" font-size="14" font-weight="700" fill="#ff7ac2">Apps and BI</text>
+<rect x="220" y="180" width="91" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="265" y="197" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Streamlit</text>
+<rect x="320.56" y="180" width="83" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="362" y="197" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Power BI</text>
+<rect x="413.28" y="180" width="59" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="443" y="197" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Excel</text>
+<rect x="482.47999999999996" y="180" width="44" height="26" rx="13" fill="#ffffff14" stroke="#ffffff1f"/><text x="504" y="197" text-anchor="middle" font-size="14" fill="#cbd5e1" font-weight="600">Git</text>
+</svg>
