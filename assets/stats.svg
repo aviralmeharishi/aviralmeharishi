@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>At a glance</title><defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff1493"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1b1240"/></linearGradient></defs>
+<rect x="0" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#ffffff22"/>
+<text x="152" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">6</text>
+<text x="152" y="96" text-anchor="middle" font-size="15" fill="#94a3b8">live apps</text>
+<rect x="325" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
+<rect x="325.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#ffffff22"/>
+<text x="478" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">13</text>
+<text x="478" y="96" text-anchor="middle" font-size="15" fill="#94a3b8">ML projects</text>
+<rect x="650" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
+<rect x="650.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#ffffff22"/>
+<text x="802" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">15</text>
+<text x="802" y="96" text-anchor="middle" font-size="15" fill="#94a3b8">datasets explored</text>
+<rect x="975" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
+<rect x="975.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#ffffff22"/>
+<text x="1128" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">4</text>
+<text x="1128" y="96" text-anchor="middle" font-size="15" fill="#94a3b8">SQL case studies</text>
+</svg>
