@@ -47,3 +47,13 @@ While building Cardiolens I found that blood group O had **zero** heart-disease 
 ## Skills
 
 <img src="assets/skills.svg" alt="Python, pandas, SQL, scikit-learn, XGBoost, LightGBM, Gemini API, RAG, NLP, Streamlit, Power BI, Excel" width="100%">
+
+## Right now
+
+Time series forecasting on Delhi air quality, with two Diwalis in the data, and more LLM and NLP projects.
+
+## Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aviralmeharishi)
+[![Resume](https://img.shields.io/badge/Resume-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1FtDDixcriYjhBAfrsF_CjidAteWHd06-/view?usp=drive_link)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aviralmeharishi@gmail.com)
