@@ -3,7 +3,7 @@
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#151b2e"/></linearGradient></defs>
 <rect x="0" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
 <rect x="0.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#ffffff22"/>
-<text x="152" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">6</text>
+<text x="152" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">7</text>
 <text x="152" y="96" text-anchor="middle" font-size="15" fill="#94a3b8">live apps</text>
 <rect x="325" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
 <rect x="325.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#ffffff22"/>
