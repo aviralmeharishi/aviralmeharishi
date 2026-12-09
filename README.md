@@ -25,4 +25,8 @@ Most of my projects have a live app, and every README says plainly what the mode
 <a href="https://mindcheck-whxhq4grx9xlzqpgfze8ku.streamlit.app/"><img src="assets/card-mindcheck.svg" width="49%" alt="MindCheck"></a>
 </p>
 
-<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-)</sub>
+<p align="center">
+<a href="https://github.com/aviralmeharishi/sentiment-analysis"><img src="assets/card-union-budget.svg" width="49%" alt="Union Budget"></a>
+</p>
+
+<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
