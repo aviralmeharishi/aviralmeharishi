@@ -58,6 +58,7 @@ While building Cardiolens I found that blood group O had **zero** heart-disease 
 - [**Machine Learning**](https://github.com/aviralmeharishi/machine-learning): 13 end-to-end projects in classification, regression and clustering.
 - [**Data Explorations**](https://github.com/aviralmeharishi/Data-Explorations): 15 real datasets taken from clean-up to findings, including Lok Sabha 2024 seat maps.
 - [**SQL Case Studies**](https://github.com/aviralmeharishi/sql): four MySQL business case studies, up to window functions and CTEs.
+- [**India AQI**](https://github.com/aviralmeharishi/India-AQI-Analysis): one notebook that turns raw sensor data into a daily AQI, charts, tests and a prediction for any city.
 - [**ETL**](https://github.com/aviralmeharishi/etl-extract_transform_load), [**Excel**](https://github.com/aviralmeharishi/projects-on-excel) and [**Dashboarding**](https://github.com/aviralmeharishi/dashboarding) (Power BI).
 
 ## Skills
