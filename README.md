@@ -21,6 +21,8 @@ Most of my projects have a live app, and every README says plainly what the mode
 - **The weekday does not matter** (Kruskal p = 0.986).
 - **"Tomorrow = today" beat a Random Forest and KNN** at predicting next-day PM2.5. I report that as a result and not as a failure.
 
+[Read the analysis](https://github.com/aviralmeharishi/India-AQI-Analysis/blob/main/delhi/ANALYSIS.md) &nbsp;·&nbsp; [Open the repo](https://github.com/aviralmeharishi/India-AQI-Analysis) &nbsp;·&nbsp; [Run it for your own city](https://github.com/aviralmeharishi/India-AQI-Analysis/tree/main/template)
+
 ## Projects
 
 <p align="center">
