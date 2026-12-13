@@ -16,6 +16,11 @@ Most of my projects have a live app, and every README says plainly what the mode
 
 <p align="center"><a href="https://github.com/aviralmeharishi/India-AQI-Analysis"><img src="https://raw.githubusercontent.com/aviralmeharishi/India-AQI-Analysis/main/delhi/assets/monthly-aqi.png" width="90%" alt="Delhi average AQI by month: worst in November and December"></a></p>
 
+- **29 of 30 days** in Nov 2025 were "Very Poor" or worse (AQI above 300).
+- **Oct to Nov 2026 was cleaner** than 2025: 42% of days above 300 against 67% (Mann-Whitney p = 0.0115).
+- **The weekday does not matter** (Kruskal p = 0.986).
+- **"Tomorrow = today" beat a Random Forest and KNN** at predicting next-day PM2.5. I report that as a result and not as a failure.
+
 ## Projects
 
 <p align="center">
