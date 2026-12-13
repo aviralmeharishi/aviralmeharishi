@@ -14,6 +14,8 @@ Most of my projects have a live app, and every README says plainly what the mode
 
 **Delhi's air, from raw government sensor data to a tested conclusion.** I downloaded daily readings from 39 stations, cleaned them, built the AQI myself on the Indian CPCB scale, and then checked what the data does and does not support.
 
+<p align="center"><a href="https://github.com/aviralmeharishi/India-AQI-Analysis"><img src="https://raw.githubusercontent.com/aviralmeharishi/India-AQI-Analysis/main/delhi/assets/monthly-aqi.png" width="90%" alt="Delhi average AQI by month: worst in November and December"></a></p>
+
 ## Projects
 
 <p align="center">
