@@ -66,7 +66,7 @@ While building Cardiolens I found that blood group O had **zero** heart-disease 
 
 ## Right now
 
-Time series forecasting on Delhi air quality, with two Diwalis in the data, and more LLM and NLP projects.
+Taking the AQI notebook to more Indian cities, plus more LLM and NLP projects.
 
 ## Get in touch
 
