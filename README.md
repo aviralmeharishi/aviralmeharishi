@@ -10,6 +10,10 @@
 
 Most of my projects have a live app, and every README says plainly what the model can and cannot do.
 
+## Featured: India AQI
+
+**Delhi's air, from raw government sensor data to a tested conclusion.** I downloaded daily readings from 39 stations, cleaned them, built the AQI myself on the Indian CPCB scale, and then checked what the data does and does not support.
+
 ## Projects
 
 <p align="center">
