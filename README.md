@@ -67,7 +67,7 @@ While building Cardiolens I found that blood group O had **zero** heart-disease 
 
 ## Right now
 
-Taking the AQI notebook to more Indian cities, plus more LLM and NLP projects.
+Taking the AQI notebook to more Indian cities, filling the last gaps in the Union Budget analysis, and building more LLM and NLP projects.
 
 ## Get in touch
 
