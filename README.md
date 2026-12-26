@@ -4,7 +4,11 @@
 
 <p><b><a href="#featured-india-aqi">Featured</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#a-closer-look">A closer look</a> &nbsp;·&nbsp; <a href="#practice">Practice</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#get-in-touch">Contact</a></b></p>
 
-<img src="assets/stats.svg" alt="7 live apps, 13 ML projects, 15 datasets explored, 4 SQL case studies" width="100%">
+<img src="assets/stats.svg" alt="7 live apps, 16 ML projects, 15 datasets explored, 4 SQL case studies" width="100%">
+
+<br>
+
+<a href="https://github.com/aviralmeharishi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=aviralmeharishi&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=7DD3FC&amp;fire=FB8C00&amp;currStreakNum=E6EDF3&amp;sideNums=7DD3FC&amp;currStreakLabel=7DD3FC&amp;sideLabels=94A3B8&amp;dates=8B949E&amp;border_radius=14"><img src="https://streak-stats.demolab.com/?user=aviralmeharishi&amp;background=FFFFFF&amp;border=D0D7DE&amp;stroke=D0D7DE&amp;ring=0284C7&amp;fire=FB8C00&amp;currStreakNum=1F2328&amp;sideNums=0284C7&amp;currStreakLabel=0284C7&amp;sideLabels=57606A&amp;dates=656D76&amp;border_radius=14" alt="Aviral Meharishi GitHub Streak Stats" width="68%"></picture></a>
 
 </div>
 
@@ -45,7 +49,7 @@ Most of my projects have a live app, and every README says plainly what the mode
 <a href="https://github.com/aviralmeharishi/sentiment-analysis"><img src="assets/card-union-budget.svg" width="49%" alt="Union Budget"></a>
 </p>
 
-<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/wasserstoff) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/-are-you-depressed-ai-knows-) · [HELP-NGO](https://github.com/aviralmeharishi/help-ngo) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
+<sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/DocuMind) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/MindCheck) · [HELP-NGO](https://github.com/aviralmeharishi/help-ngo) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
 
 ## A closer look
 
@@ -55,7 +59,7 @@ While building Cardiolens I found that blood group O had **zero** heart-disease 
 
 ## Practice
 
-- [**Machine Learning**](https://github.com/aviralmeharishi/machine-learning): 13 end-to-end projects in classification, regression and clustering.
+- [**Machine Learning**](https://github.com/aviralmeharishi/machine-learning): 16 end-to-end projects in classification, regression and clustering.
 - [**Data Explorations**](https://github.com/aviralmeharishi/Data-Explorations): 15 real datasets taken from clean-up to findings, including Lok Sabha 2024 seat maps.
 - [**SQL Case Studies**](https://github.com/aviralmeharishi/sql): four MySQL business case studies, up to window functions and CTEs.
 - [**India AQI**](https://github.com/aviralmeharishi/India-AQI-Analysis): one notebook that turns raw sensor data into a daily AQI, charts, tests and a prediction for any city.
