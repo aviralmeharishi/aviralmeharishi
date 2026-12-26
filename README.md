@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Aviral Meharishi, AI engineer" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg"><img src="assets/hero_light.svg" alt="Aviral Meharishi, AI engineer" width="100%"></picture>
 
 <p><b><a href="#featured-india-aqi">Featured</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#a-closer-look">A closer look</a> &nbsp;·&nbsp; <a href="#practice">Practice</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#get-in-touch">Contact</a></b></p>
 
-<img src="assets/stats.svg" alt="7 live apps, 16 ML projects, 15 datasets explored, 4 SQL case studies" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg"><img src="assets/stats_light.svg" alt="7 live apps, 16 ML projects, 15 datasets explored, 4 SQL case studies" width="100%"></picture>
 
 <br>
 
@@ -18,7 +18,7 @@ Most of my projects have a live app, and every README says plainly what the mode
 
 **Delhi's air, from raw government sensor data to a tested conclusion.** I downloaded daily readings from 39 stations, cleaned them, built the AQI myself on the Indian CPCB scale, and then checked what the data does and does not support.
 
-<p align="center"><a href="https://github.com/aviralmeharishi/India-AQI-Analysis"><img src="https://raw.githubusercontent.com/aviralmeharishi/India-AQI-Analysis/main/delhi/assets/monthly-aqi.png" width="90%" alt="Delhi average AQI by month: worst in November and December"></a></p>
+<p align="center"><a href="https://github.com/aviralmeharishi/India-AQI-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aviralmeharishi/India-AQI-Analysis/main/delhi/assets/monthly-aqi.png"><img src="assets/monthly-aqi_light.png" alt="Delhi average AQI by month: worst in November and December" width="90%"></picture></a></p>
 
 - **29 of 30 days** in Nov 2025 were "Very Poor" or worse (AQI above 300).
 - **Oct to Nov 2026 was cleaner** than 2025: 42% of days above 300 against 67% (Mann-Whitney p = 0.0115).
@@ -30,23 +30,23 @@ Most of my projects have a live app, and every README says plainly what the mode
 ## Projects
 
 <p align="center">
-<a href="https://cardiolens-cardiovasculardiseasepredictor-iazx9keugjtd4wjyuxbg.streamlit.app/"><img src="assets/card-cardiolens.svg" width="49%" alt="Cardiolens"></a>
-<a href="https://job-genie.streamlit.app/"><img src="assets/card-job-genie.svg" width="49%" alt="Job Genie"></a>
+<a href="https://cardiolens-cardiovasculardiseasepredictor-iazx9keugjtd4wjyuxbg.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cardiolens.svg"><img src="assets/card-cardiolens_light.svg" alt="Cardiolens" width="49%"></picture></a>
+<a href="https://job-genie.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-job-genie.svg"><img src="assets/card-job-genie_light.svg" alt="Job Genie" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://documind-aviral.streamlit.app/"><img src="assets/card-documind.svg" width="49%" alt="DocuMind"></a>
-<a href="https://bodyscope.streamlit.app/"><img src="assets/card-bodyscope.svg" width="49%" alt="BodyScope"></a>
+<a href="https://documind-aviral.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-documind.svg"><img src="assets/card-documind_light.svg" alt="DocuMind" width="49%"></picture></a>
+<a href="https://bodyscope.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-bodyscope.svg"><img src="assets/card-bodyscope_light.svg" alt="BodyScope" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://hotelroomcancellationprediction.streamlit.app/"><img src="assets/card-inn-hotel.svg" width="49%" alt="INN Hotel"></a>
-<a href="https://mindcheck-whxhq4grx9xlzqpgfze8ku.streamlit.app/"><img src="assets/card-mindcheck.svg" width="49%" alt="MindCheck"></a>
+<a href="https://hotelroomcancellationprediction.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-inn-hotel.svg"><img src="assets/card-inn-hotel_light.svg" alt="INN Hotel" width="49%"></picture></a>
+<a href="https://mindcheck-whxhq4grx9xlzqpgfze8ku.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mindcheck.svg"><img src="assets/card-mindcheck_light.svg" alt="MindCheck" width="49%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://ngo-country-status-by-aviral.streamlit.app/"><img src="assets/card-help-ngo.svg" width="49%" alt="HELP-NGO"></a>
-<a href="https://github.com/aviralmeharishi/sentiment-analysis"><img src="assets/card-union-budget.svg" width="49%" alt="Union Budget"></a>
+<a href="https://ngo-country-status-by-aviral.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-help-ngo.svg"><img src="assets/card-help-ngo_light.svg" alt="HELP-NGO" width="49%"></picture></a>
+<a href="https://github.com/aviralmeharishi/sentiment-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-union-budget.svg"><img src="assets/card-union-budget_light.svg" alt="Union Budget" width="49%"></picture></a>
 </p>
 
 <sub>Each card opens the live app (Union Budget opens the write-up). Code: [Cardiolens](https://github.com/aviralmeharishi/Cardiolens-cardiovascular_disease_predictor) · [Job Genie](https://github.com/aviralmeharishi/job-genie) · [DocuMind](https://github.com/aviralmeharishi/DocuMind) · [BodyScope](https://github.com/aviralmeharishi/bodyscope-your_ai_health_companion) · [INN Hotel](https://github.com/aviralmeharishi/inn-hotel-room-cancellation-prediction-app) · [MindCheck](https://github.com/aviralmeharishi/MindCheck) · [HELP-NGO](https://github.com/aviralmeharishi/help-ngo) · [Union Budget](https://github.com/aviralmeharishi/sentiment-analysis)</sub>
@@ -67,7 +67,7 @@ While building Cardiolens I found that blood group O had **zero** heart-disease 
 
 ## Skills
 
-<img src="assets/skills.svg" alt="Python, pandas, SQL, scikit-learn, XGBoost, LightGBM, Gemini API, RAG, NLP, Streamlit, Power BI, Excel" width="100%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills.svg"><img src="assets/skills_light.svg" alt="Python, pandas, SQL, scikit-learn, XGBoost, LightGBM, Gemini API, RAG, NLP, Streamlit, Power BI, Excel" width="100%"></picture>
 
 ## Right now
 
@@ -77,6 +77,6 @@ Taking the AQI notebook to more Indian cities, filling the last gaps in the Unio
 
 Questions about a project, or want to talk data and ML? LinkedIn is the quickest way to reach me.
 
-<a href="https://www.linkedin.com/in/aviralmeharishi"><img src="assets/contact-linkedin.svg" width="190" alt="LinkedIn"></a>&nbsp;
-<a href="https://drive.google.com/file/d/1FtDDixcriYjhBAfrsF_CjidAteWHd06-/view?usp=drive_link"><img src="assets/contact-resume.svg" width="190" alt="Resume"></a>&nbsp;
-<a href="mailto:aviralmeharishi@gmail.com"><img src="assets/contact-email.svg" width="190" alt="Email"></a>
+<a href="https://www.linkedin.com/in/aviralmeharishi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin.svg"><img src="assets/contact-linkedin_light.svg" alt="LinkedIn" width="190"></picture></a>&nbsp;
+<a href="https://drive.google.com/file/d/1FtDDixcriYjhBAfrsF_CjidAteWHd06-/view?usp=drive_link"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-resume.svg"><img src="assets/contact-resume_light.svg" alt="Resume" width="190"></picture></a>&nbsp;
+<a href="mailto:aviralmeharishi@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email.svg"><img src="assets/contact-email_light.svg" alt="Email" width="190"></picture></a>
