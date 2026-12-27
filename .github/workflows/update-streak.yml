@@ -1,0 +1,46 @@
+name: Update Streak Stats SVG
+
+on:
+  schedule:
+    # Runs every 6 hours (UTC)
+    - cron: '0 */6 * * *'
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/streak_*.svg'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-streak:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate streak SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USERNAME: ${{ github.repository_owner }}
+          OUT_DIR: assets
+        run: python .github/scripts/update_streak.py
+
+      - name: Commit updated streak cards if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/streak_dark.svg assets/streak_light.svg
+          if git diff --cached --quiet; then
+            echo "No streak changes to commit."
+          else
+            git commit -m "chore: update streak stats SVGs"
+            git push
+          fi

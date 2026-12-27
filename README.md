@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://github.com/aviralmeharishi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=aviralmeharishi&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=7DD3FC&amp;fire=FB8C00&amp;currStreakNum=E6EDF3&amp;sideNums=7DD3FC&amp;currStreakLabel=7DD3FC&amp;sideLabels=94A3B8&amp;dates=8B949E&amp;border_radius=14"><img src="https://streak-stats.demolab.com/?user=aviralmeharishi&amp;background=FFFFFF&amp;border=D0D7DE&amp;stroke=D0D7DE&amp;ring=0284C7&amp;fire=FB8C00&amp;currStreakNum=1F2328&amp;sideNums=0284C7&amp;currStreakLabel=0284C7&amp;sideLabels=57606A&amp;dates=656D76&amp;border_radius=14" alt="Aviral Meharishi GitHub Streak Stats" width="68%"></picture></a>
+<a href="https://github.com/aviralmeharishi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak_dark.svg"><img src="assets/streak_light.svg" alt="Aviral Meharishi GitHub Streak Stats" width="68%"></picture></a>
 
 </div>
 
