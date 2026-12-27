@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="https://github.com/aviralmeharishi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak_dark.svg"><img src="assets/streak_light.svg" alt="Aviral Meharishi GitHub Streak Stats" width="68%"></picture></a>
+<a href="https://github.com/aviralmeharishi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak_dark.svg"><img src="assets/streak_light.svg" alt="Aviral Meharishi GitHub Streak Stats" width="100%"></picture></a>
 
 </div>
 
