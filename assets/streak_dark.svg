@@ -25,7 +25,7 @@
 <!-- Total Contributions -->
 <text x="140" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">886</text>
 <text x="140" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="#cbd5e1">Total Contributions</text>
-<text x="140" y="156" text-anchor="middle" font-size="13" fill="#e2e8f0">Oct 20, 2024 - Present</text>
+<text x="140" y="156" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Oct 20, 2024 - Present</text>
 
 <!-- Current Streak Ring + Flame -->
 <circle cx="420" cy="76" r="44" fill="none" stroke="url(#ac)" stroke-width="6.5" stroke-dasharray="235 45" stroke-linecap="round" transform="rotate(-63 420 76)"/>
@@ -35,10 +35,10 @@
 </g>
 <text x="420" y="90" text-anchor="middle" font-size="38" font-weight="800" fill="#f8fafc">25</text>
 <text x="420" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="url(#ac)">Current Streak</text>
-<text x="420" y="174" text-anchor="middle" font-size="13" fill="#e2e8f0">Dec 3 - Dec 27</text>
+<text x="420" y="174" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Dec 3 - Dec 27</text>
 
 <!-- Longest Streak -->
 <text x="700" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">25</text>
 <text x="700" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="#cbd5e1">Longest Streak</text>
-<text x="700" y="156" text-anchor="middle" font-size="13" fill="#e2e8f0">Dec 3 - Dec 27</text>
+<text x="700" y="156" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Dec 3 - Dec 27</text>
 </svg>

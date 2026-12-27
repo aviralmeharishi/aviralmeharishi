@@ -19,7 +19,7 @@ THEMES = {
         "fire": "#fb8c00",
         "curr_num": "#f8fafc",
         "label": "#cbd5e1",
-        "date": "#e2e8f0",
+        "date": "#ffffff",
         "glow": "#a5b4fc",
         "glow_op": "0.14",
     },
@@ -33,7 +33,7 @@ THEMES = {
         "fire": "#fb8c00",
         "curr_num": "#0f172a",
         "label": "#334155",
-        "date": "#1e293b",
+        "date": "#0f172a",
         "glow": "#4f46e5",
         "glow_op": "0.07",
     },
@@ -178,7 +178,7 @@ def render_svg(stats: dict, theme: dict, mode: str) -> str:
 <!-- Total Contributions -->
 <text x="140" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">{total_str}</text>
 <text x="140" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="{theme['label']}">Total Contributions</text>
-<text x="140" y="156" text-anchor="middle" font-size="13" fill="{theme['date']}">{stats['total_range']}</text>
+<text x="140" y="156" text-anchor="middle" font-size="13" font-weight="600" fill="{theme['date']}">{stats['total_range']}</text>
 
 <!-- Current Streak Ring + Flame -->
 <circle cx="420" cy="76" r="44" fill="none" stroke="url(#ac)" stroke-width="6.5" stroke-dasharray="235 45" stroke-linecap="round" transform="rotate(-63 420 76)"/>
@@ -188,12 +188,12 @@ def render_svg(stats: dict, theme: dict, mode: str) -> str:
 </g>
 <text x="420" y="90" text-anchor="middle" font-size="38" font-weight="800" fill="{theme['curr_num']}">{curr_str}</text>
 <text x="420" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="url(#ac)">Current Streak</text>
-<text x="420" y="174" text-anchor="middle" font-size="13" fill="{theme['date']}">{stats['current_range']}</text>
+<text x="420" y="174" text-anchor="middle" font-size="13" font-weight="600" fill="{theme['date']}">{stats['current_range']}</text>
 
 <!-- Longest Streak -->
 <text x="700" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">{long_str}</text>
 <text x="700" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="{theme['label']}">Longest Streak</text>
-<text x="700" y="156" text-anchor="middle" font-size="13" fill="{theme['date']}">{stats['longest_range']}</text>
+<text x="700" y="156" text-anchor="middle" font-size="13" font-weight="600" fill="{theme['date']}">{stats['longest_range']}</text>
 </svg>
 '''
 
