@@ -23,7 +23,7 @@
 <line x1="560" y1="36" x2="560" y2="174" stroke="#30363d" stroke-width="1"/>
 
 <!-- Total Contributions -->
-<text x="140" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">884</text>
+<text x="140" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">885</text>
 <text x="140" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="#94a3b8">Total Contributions</text>
 <text x="140" y="156" text-anchor="middle" font-size="13" fill="#64748b">Oct 20, 2024 - Present</text>
 
