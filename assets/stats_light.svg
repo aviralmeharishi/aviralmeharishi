@@ -11,7 +11,7 @@
 <text x="478" y="96" text-anchor="middle" font-size="15" fill="#64748b">ML projects</text>
 <rect x="650" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
 <rect x="650.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#cbd5e1"/>
-<text x="802" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">15</text>
+<text x="802" y="68" text-anchor="middle" font-size="50" font-weight="800" fill="url(#ac)">17</text>
 <text x="802" y="96" text-anchor="middle" font-size="15" fill="#64748b">datasets explored</text>
 <rect x="975" y="0" width="305" height="120" rx="20" fill="url(#bg)"/>
 <rect x="975.5" y="0.5" width="304" height="119" rx="19.5" fill="none" stroke="#cbd5e1"/>
