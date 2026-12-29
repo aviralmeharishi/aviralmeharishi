@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg"><img src="assets/hero_light.svg" alt="Aviral Meharishi, AI engineer" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg"><img src="assets/hero_light.svg" alt="Aviral Meharishi, AI enthusiast" width="100%"></picture>
 
 <p><b><a href="#featured-india-aqi">Featured</a> &nbsp;·&nbsp; <a href="#projects">Projects</a> &nbsp;·&nbsp; <a href="#a-closer-look">A closer look</a> &nbsp;·&nbsp; <a href="#practice">Practice</a> &nbsp;·&nbsp; <a href="#skills">Skills</a> &nbsp;·&nbsp; <a href="#get-in-touch">Contact</a></b></p>
 
