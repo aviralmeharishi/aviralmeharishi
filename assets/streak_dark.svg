@@ -23,7 +23,7 @@
 <line x1="560" y1="36" x2="560" y2="174" stroke="#30363d" stroke-width="1"/>
 
 <!-- Total Contributions -->
-<text x="140" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">944</text>
+<text x="140" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">946</text>
 <text x="140" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="#cbd5e1">Total Contributions</text>
 <text x="140" y="156" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Oct 20, 2024 - Present</text>
 
@@ -33,12 +33,12 @@
   <path d="M12 0C12 0 18.5 6.2 18.5 12.2C18.5 16.5 15.6 19.8 12 19.8C8.4 19.8 5.5 16.5 5.5 12.2C5.5 10.1 6.4 8.2 7.4 6.9C7.5 8.6 8.6 9.8 9.9 9.8C9.1 7.1 10.2 3.2 12 0Z" fill="#fb8c00"/>
   <path d="M12 11.4C12 11.4 14.5 13.7 14.5 16C14.5 17.6 13.4 18.8 12 18.8C10.6 18.8 9.5 17.6 9.5 16C9.5 13.7 12 11.4 12 11.4Z" fill="#fde047"/>
 </g>
-<text x="420" y="90" text-anchor="middle" font-size="38" font-weight="800" fill="#f8fafc">30</text>
+<text x="420" y="90" text-anchor="middle" font-size="38" font-weight="800" fill="#f8fafc">31</text>
 <text x="420" y="148" text-anchor="middle" font-size="17" font-weight="700" fill="url(#ac)">Current Streak</text>
-<text x="420" y="174" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Dec 3, 2026 - Jan 1, 2027</text>
+<text x="420" y="174" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Dec 3, 2026 - Jan 2, 2027</text>
 
 <!-- Longest Streak -->
-<text x="700" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">30</text>
+<text x="700" y="92" text-anchor="middle" font-size="42" font-weight="800" fill="url(#ac)">31</text>
 <text x="700" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="#cbd5e1">Longest Streak</text>
-<text x="700" y="156" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Dec 3, 2026 - Jan 1, 2027</text>
+<text x="700" y="156" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Dec 3, 2026 - Jan 2, 2027</text>
 </svg>
